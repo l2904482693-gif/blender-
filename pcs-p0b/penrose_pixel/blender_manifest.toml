@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "penrose_pixel"
+version = "1.8.0"
+name = "Penrose Pixel"
+tagline = "Preview pixel art and export textured stills or PNG sequences"
+maintainer = "Lii"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Export pixel art PNG images to the selected directory"
+
+
+
+
